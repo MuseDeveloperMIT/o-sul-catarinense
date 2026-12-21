@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musedevelopermit.github.io/o-sul-catarinense/sitemap.xml
