@@ -4,12 +4,39 @@
 <link>https://musedevelopermit.github.io/o-sul-catarinense/</link>
 <description>Jornalismo de Santa Catarina inteira, com base em Criciúma e no Sul do estado</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:22:00 -0300</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:45:00 -0300</lastBuildDate>
 <ttl>60</ttl>
 <managingEditor>redacao.osulcatarinense@gmail.com (Redação O Sul Catarinense)</managingEditor>
 <copyright>2026 O Sul Catarinense</copyright>
 <image><url>https://musedevelopermit.github.io/o-sul-catarinense/assets/logo.jpg</url><title>O Sul Catarinense</title><link>https://musedevelopermit.github.io/o-sul-catarinense/</link></image>
 <atom:link href="https://musedevelopermit.github.io/o-sul-catarinense/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Verão no Sul: só três pontos estão impróprios para banho, aponta IMA</title>
+<link>https://musedevelopermit.github.io/o-sul-catarinense/noticias/balneabilidade-sul-sc-tres-pontos-improprios-dezembro-2026/</link>
+<guid isPermaLink="true">https://musedevelopermit.github.io/o-sul-catarinense/noticias/balneabilidade-sul-sc-tres-pontos-improprios-dezembro-2026/</guid>
+<description>Relatório de 18 de dezembro, com coletas de 14 a 16 de dezembro, indica boa balneabilidade no litoral sul catarinense.</description>
+<category>Meio Ambiente</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+<enclosure url="https://musedevelopermit.github.io/o-sul-catarinense/assets/balneabilidade.jpg" length="111651" type="image/jpeg"/>
+</item>
+<item>
+<title>Seara abre 100 vagas de operador de produção em Forquilhinha, sem experiência</title>
+<link>https://musedevelopermit.github.io/o-sul-catarinense/noticias/seara-100-vagas-operador-producao-forquilhinha/</link>
+<guid isPermaLink="true">https://musedevelopermit.github.io/o-sul-catarinense/noticias/seara-100-vagas-operador-producao-forquilhinha/</guid>
+<description>As oportunidades são CLT, também destinadas a pessoas com deficiência (PCD), para candidatos maiores de 18 anos.</description>
+<category>Empregos</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+<enclosure url="https://musedevelopermit.github.io/o-sul-catarinense/assets/seara-vagas.jpg" length="164396" type="image/jpeg"/>
+</item>
+<item>
+<title>Prefeito de Criciúma é eleito presidente do CINCATARINA para 2027</title>
+<link>https://musedevelopermit.github.io/o-sul-catarinense/noticias/vaguinho-presidente-cincatarina-2027/</link>
+<guid isPermaLink="true">https://musedevelopermit.github.io/o-sul-catarinense/noticias/vaguinho-presidente-cincatarina-2027/</guid>
+<description>Vagner Espíndola assume o consórcio em 1º de janeiro de 2027. É a primeira vez que um prefeito de Criciúma preside o CINCATARINA.</description>
+<category>Criciúma</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+<enclosure url="https://musedevelopermit.github.io/o-sul-catarinense/assets/cincatarina.jpg" length="137200" type="image/jpeg"/>
+</item>
 <item>
 <title>Futsal feminino de Criciúma fecha 2026 com prata e bronze na base</title>
 <link>https://musedevelopermit.github.io/o-sul-catarinense/noticias/futsal-feminino-criciuma-medalhas-2026/</link>
