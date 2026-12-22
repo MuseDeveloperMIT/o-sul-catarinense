@@ -2,3 +2,25 @@
 h1.page-title{font-size:clamp(26px,4vw,44px);line-height:1.05;margin:8px 0}.skip{position:absolute;left:-9999px;top:0;background:#0b3d2c;color:#fff;padding:10px 16px;font-family:Arial;z-index:10}.skip:focus{left:8px;top:8px}.breadcrumb{font-family:Arial;font-size:13px;color:#555;margin-bottom:14px;white-space:normal;border:0;padding:0}.share{font-family:Arial;font-size:15px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:12px 0;margin:24px 0;display:flex;gap:14px;flex-wrap:wrap}.related{margin-top:28px}.related h2{font-size:28px}.related .grid{grid-template-columns:repeat(3,1fr)}@media(max-width:760px){.related .grid{grid-template-columns:1fr}}@media print{.top,nav,.share,.skip{display:none!important}body{color:#000}article{max-width:none}a{color:#000;text-decoration:none}footer{background:#fff;color:#000}}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .foto-materia{margin:0 0 18px}.foto-materia figcaption{font-family:Arial;color:#666;font-size:13px;margin-top:6px}
 h2.card-title{font-size:1.17em;line-height:1.2;margin:1em 0}
+
+/* QA mobile 2026-12-22: sem corte lateral; manchete e últimas empilhadas no celular */
+html,body{max-width:100%;overflow-x:clip}
+body{overflow-wrap:break-word}
+img,video,iframe,table{max-width:100%}
+main,.hero,.grid,.related .grid{min-width:0}
+.hero{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.grid,.related .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero>*,.grid>*,.related .grid>*,aside{min-width:0;max-width:100%}
+aside a,.card a,h2 a{overflow-wrap:anywhere}
+nav{max-width:100%;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.search input{min-width:0}
+@media(max-width:900px){
+  .hero,.grid,.related .grid{grid-template-columns:minmax(0,1fr)}
+  main{padding:16px 14px}
+  header{padding:20px 12px 10px}
+  .logo{font-size:clamp(32px,10vw,48px)}
+  h2{font-size:clamp(24px,7vw,34px)}
+  aside{border-top:3px solid #0b3d2c;padding-top:12px;margin-top:8px}
+  .top{justify-content:center;text-align:center}
+  footer{padding:24px 14px;overflow-wrap:anywhere}
+}
