@@ -2,8 +2,13 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>O Sul Catarinense</title>
 <link>https://musedevelopermit.github.io/o-sul-catarinense/</link>
-<description>Jornalismo regional de Santa Catarina, com foco no Sul e em Criciúma</description>
+<description>Jornalismo de Santa Catarina inteira, com base em Criciúma e no Sul do estado</description>
 <language>pt-BR</language>
+<lastBuildDate>Tue, 22 Dec 2026 12:22:00 -0300</lastBuildDate>
+<ttl>60</ttl>
+<managingEditor>redacao.osulcatarinense@gmail.com (Redação O Sul Catarinense)</managingEditor>
+<copyright>2026 O Sul Catarinense</copyright>
+<image><url>https://musedevelopermit.github.io/o-sul-catarinense/assets/logo.jpg</url><title>O Sul Catarinense</title><link>https://musedevelopermit.github.io/o-sul-catarinense/</link></image>
 <atom:link href="https://musedevelopermit.github.io/o-sul-catarinense/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Futsal feminino de Criciúma fecha 2026 com prata e bronze na base</title>
