@@ -156,7 +156,7 @@ header::after{content:"";display:block;height:4px;margin:14px auto 0;max-width:1
 .hero{align-items:start}
 @media(min-width:901px){
   /* últimas na altura da manchete: sem vazio embaixo dela */
-  aside p:nth-of-type(n+11){display:none}
+  aside p:nth-of-type(n+8){display:none}
   aside::after{content:"";display:block}
 }
 footer{border-top:4px solid;border-image:linear-gradient(90deg,var(--verde) 0 62%,#fff 62% 70%,var(--vermelho) 70% 100%) 1}
