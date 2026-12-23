@@ -1,1 +1,36 @@
-{"name":"Publicar site.zip","on":{"workflow_dispatch":null,"push":{"paths":["site.zip"]}},"permissions":{"contents":"write"},"jobs":{"publish":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4"},{"name":"Extrair e publicar sem apagar existentes","run":"set -euo pipefail\ntest -f site.zip\nunzip -l site.zip | head -n 300\nrm -rf /tmp/site-src\nmkdir -p /tmp/site-src\nunzip -q site.zip -d /tmp/site-src\nSRC=/tmp/site-src\nif [ ! -f \"$SRC/index.html\" ]; then IDX=$(find \"$SRC\" -maxdepth 3 -name index.html -print | head -n 1); test -n \"$IDX\"; SRC=$(dirname \"$IDX\"); fi\necho Fonte: $SRC\nls -la \"$SRC\"\ntest -f \"$SRC/index.html\"\nrsync -a --exclude '.git/' --exclude '.github/' --exclude '__MACOSX/' --exclude '.DS_Store' --exclude 'site.zip' \"$SRC\"/ ./\nrm -f site.zip\ngit config user.name 'github-actions[bot]'\ngit config user.email '41898282+github-actions[bot]@users.noreply.github.com'\ngit add -A\ngit status --short | head -n 300\nif git diff --cached --quiet; then echo Sem-alteracoes; exit 0; fi\ngit commit -m 'Publica site atualizado SC inteira Cidades idiomas PT ES HT FR EN'\ngit push\n"}]}}}
+name: Publicar site.zip
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - site.zip
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair e publicar sem apagar existentes
+        run: |
+          set -euo pipefail
+          if [ ! -f site.zip ]; then curl -fL https://github.com/MuseDeveloperMIT/o-sul-catarinense/releases/latest/download/site.zip -o site.zip; fi
+          test -f site.zip
+          unzip -l site.zip | head -n 300
+          rm -rf /tmp/site-src
+          mkdir -p /tmp/site-src
+          unzip -q site.zip -d /tmp/site-src
+          SRC=/tmp/site-src
+          if [ ! -f "$SRC/index.html" ]; then IDX=$(find "$SRC" -maxdepth 3 -name index.html -print | head -n 1); test -n "$IDX"; SRC=$(dirname "$IDX"); fi
+          echo Fonte: $SRC
+          ls -la "$SRC"
+          test -f "$SRC/index.html"
+          rsync -a --exclude '.git/' --exclude '.github/' --exclude '__MACOSX/' --exclude '.DS_Store' --exclude 'site.zip' "$SRC"/ ./
+          rm -f site.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short | head -n 300
+          if git diff --cached --quiet; then echo Sem-alteracoes; exit 0; fi
+          git commit -m 'Publica site atualizado SC inteira Cidades idiomas PT ES HT FR EN'
+          git push
